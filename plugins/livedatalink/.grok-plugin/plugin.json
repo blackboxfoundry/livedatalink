@@ -1,0 +1,20 @@
+{
+  "name": "livedatalink",
+  "version": "1.0.0",
+  "displayName": "LiveDataLink",
+  "description": "LiveDataLink remote MCP connector: 381 read-only, source-linked public-data tools across 82 domains (FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data, CVEs and more).",
+  "author": {
+    "name": "Blackbox Foundry LLC",
+    "email": "support@livedatalink.ai",
+    "url": "https://livedatalink.ai"
+  },
+  "homepage": "https://livedatalink.ai",
+  "repository": "https://github.com/blackboxfoundry/livedatalink",
+  "license": "MIT",
+  "keywords": [
+    "livedatalink",
+    "livedatalink public data",
+    "livedatalink mcp"
+  ],
+  "logo": "assets/logo.png"
+}

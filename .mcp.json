@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "livedatalink": {
+      "type": "http",
+      "url": "https://livedatalink.ai/mcp"
+    }
+  }
+}
