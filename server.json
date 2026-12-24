@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.blackboxfoundry/livedatalink",
-  "description": "393 public-data tools across 84 domains; 9 vertical MCP bundles + OAuth 2.1. Free tier.",
+  "description": "413 public-data tools across 92 domains; 9 vertical MCP bundles + OAuth 2.1. Free tier.",
   "title": "LiveDataLink",
-  "version": "1.9.1",
+  "version": "1.9.3",
   "websiteUrl": "https://livedatalink.ai",
   "repository": {
     "url": "https://github.com/blackboxfoundry/livedatalink",
