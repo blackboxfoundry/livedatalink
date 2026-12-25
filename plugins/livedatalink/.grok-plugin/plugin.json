@@ -2,7 +2,7 @@
   "name": "livedatalink",
   "version": "1.1.0",
   "displayName": "LiveDataLink",
-  "description": "LiveDataLink remote MCP connector: 413 read-only, source-linked public-data tools across 92 domains, 9 vertical MCP bundles, and OAuth 2.1 (FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data, CVEs and more).",
+  "description": "LiveDataLink remote MCP connector: 443 read-only, source-linked public-data tools across 101 domains, 9 vertical MCP bundles, and OAuth 2.1 (FMCSA carriers, sanctions, SEC filings, federal courts, federal spending, economic data, CVEs and more).",
   "author": {
     "name": "Blackbox Foundry LLC",
     "email": "support@livedatalink.ai",

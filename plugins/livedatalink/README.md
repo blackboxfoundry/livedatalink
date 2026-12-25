@@ -1,6 +1,6 @@
 # LiveDataLink (Grok Build plugin)
 
-LiveDataLink is a hosted, remote MCP connector for source-linked public records: **413 read-only tools across 92 domains**, including FMCSA carrier safety, OFAC/EU/UN/BIS sanctions screening, SEC EDGAR filings, federal courts, FRED/BLS/BEA economic data, CVE/CISA vulnerabilities, EPA, FEMA, USAspending, SAM.gov, HUD, clinical trials and property records.
+LiveDataLink is a hosted, remote MCP connector for source-linked public records: **443 read-only tools across 101 domains**, including FMCSA carrier safety, OFAC/EU/UN/BIS sanctions screening, SEC EDGAR filings, federal courts, FRED/BLS/BEA economic data, CVE/CISA vulnerabilities, EPA, FEMA, USAspending, SAM.gov, HUD, clinical trials and property records.
 
 ## What this plugin installs
 
