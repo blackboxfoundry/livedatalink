@@ -9,6 +9,8 @@ Choose the data tools your workflow needs. The record count covers indexed nonpr
 [![Domains](https://img.shields.io/badge/domains-101-blue)](https://livedatalink.ai/tools)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blackboxfoundry-livedatalink-3de7e82d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blackboxfoundry-livedatalink-3de7e82d)
+
 LiveDataLink is a hosted MCP (Model Context Protocol) server that gives AI agents access to government, regulatory, market, compliance, healthcare, and risk data through a single Streamable HTTP endpoint. Freshness varies by source; see the [source catalog](https://livedatalink.ai/data) and [trust information](https://livedatalink.ai/trust). Free tier available with no credit card.
 
 As of v1.9.5 the catalog includes 9 private BYO-Key connectors (30 BYO-key tools): Stripe Merchant, HubSpot CRM, Samsara Fleet, Middesk KYB, QuickBooks Online, Plaid, Motive Fleet, UniCourt Legal, and Sayari KYB. These read your own provider account with a key you save through the authenticated `POST /v1/byo/credentials` vault; without a saved key they return `[BYO_KEY_REQUIRED]`.
